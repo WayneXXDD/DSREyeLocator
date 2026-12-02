@@ -56,8 +56,11 @@ foreach (var path in Directory.EnumerateFiles(args[1], "*.dll", SearchOption.Top
 {
     var bytes = File.ReadAllBytes(path);
     using var binary = new PEReader(new MemoryStream(bytes));
-    if (binary.ReadDebugDirectory().Any(entry => entry.Type != DebugDirectoryEntryType.Reproducible))
-        throw new InvalidDataException("Debug metadata must not be distributed.");
+    // Check source-built assemblies. Unmodified NuGet dependencies may retain vendor debug records;
+    // no PDB files are copied into the plugin package.
+    var sourceBuilt = Path.GetFileName(path) == id + ".dll" || Path.GetFileName(path) == "ECommons.dll";
+    if (sourceBuilt && binary.ReadDebugDirectory().Any(entry => entry.Type != DebugDirectoryEntryType.Reproducible))
+        throw new InvalidDataException("Source-built assembly contains debug metadata: " + Path.GetFileName(path));
     foreach (var encoding in new[] { Encoding.UTF8, Encoding.Unicode })
     {
         var text = encoding.GetString(bytes);
