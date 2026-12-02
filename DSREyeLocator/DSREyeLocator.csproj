@@ -2,7 +2,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<Authors>NightmareXIV</Authors>
-		<Version>2.0.1.10</Version>
+		<Version>2.0.1.11</Version>
 	</PropertyGroup>
 
 	<PropertyGroup>
@@ -27,7 +27,6 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-	  <PackageReference Include="DalamudPackager" Version="2.1.12" />
 	  <PackageReference Include="ExposedObject" Version="2.1.0" />
 	</ItemGroup>
 

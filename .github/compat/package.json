@@ -1,0 +1,41 @@
+{
+  "InternalName": "DSREyeLocator",
+  "Name": "DSR Toolbox",
+  "Version": "2.0.1.11",
+  "Project": "DSREyeLocator/DSREyeLocator.csproj",
+  "Manifest": "DSREyeLocator/DSREyeLocator.json",
+  "Upstream": "NightmareXIV/DSREyeLocator",
+  "ChangedOriginalFiles": [
+    "DSREyeLocator/DSREyeLocator.csproj"
+  ],
+  "ConfigFiles": [
+    "DSREyeLocator/Config.cs",
+    "DSREyeLocator/DSREyeLocator.cs"
+  ],
+  "ECommonsCommit": "fa0a06c4303bed258296139b7fa664925b59d625",
+  "ECommonsMapPatch": ".github/compat/ECommons.MapEffect.cs.txt",
+  "Resources": [
+    "DSREyeLocator/no1.png",
+    "DSREyeLocator/no2.png",
+    "DSREyeLocator/yes.png"
+  ],
+  "NativeChecks": [
+    {
+      "Assembly": "ECommons.dll",
+      "Namespace": "ECommons.Hooks",
+      "Type": "MapEffect",
+      "Method": "ProcessMapEffectDetour",
+      "SdkType": "ContentDirector",
+      "SdkDelegate": "ApplyMapEffect"
+    },
+    {
+      "Assembly": "ECommons.dll",
+      "Namespace": "",
+      "Type": "ProcessMapEffect",
+      "Method": "Invoke",
+      "SdkType": "ContentDirector",
+      "SdkDelegate": "ApplyMapEffect"
+    }
+  ],
+  "UpstreamBase": "75a1abef4d36ea7b1f2d0af9659e36b2f9e9b60f"
+}
