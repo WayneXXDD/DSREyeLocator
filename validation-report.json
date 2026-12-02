@@ -1,0 +1,16 @@
+{
+  "Plugin": "DSREyeLocator",
+  "Version": "2.0.1.11",
+  "DalamudApiLevel": 15,
+  "SourceCommit": "6c54143c3fd863647065a854cb5280c95fc713d8",
+  "UpstreamBase": "75a1abef4d36ea7b1f2d0af9659e36b2f9e9b60f",
+  "DllSha256": "3e4acecdeebc02946bd13645f663303b478c07dd0e50362ec354530b1fa5eeed",
+  "ZipSha256": "9a7ac53ac303406b2b9db3c4ce1d4d8150f9dada9374677552ef3f75cfa7c132",
+  "SourceZipSha256": "06af741430219ece5b6cf1a4172005f4e37e9a1b5b3ec533d5e71ed551aa15f6",
+  "SdkSha256": "2ead3c5917276763cd872c9b8594c66b2e1aae1a7181e6d35aaff3e0111aef08",
+  "ConfigurationSourceUnchanged": true,
+  "NativeHookSignaturesVerified": true,
+  "BinaryPrivacyCheckPassed": true,
+  "InGameTested": false,
+  "ECommonsCommit": "fa0a06c4303bed258296139b7fa664925b59d625"
+}
